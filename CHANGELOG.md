@@ -5,6 +5,15 @@ release.
 
 `.github/workflows/release.yml` writes the entries. Do not edit them by hand.
 
+## v1.0.9 - 2026-12-10
+
+| Image | Digest | Source commit |
+|---|---|---|
+| keygen (write gate) | `sha256:781096676f8f7ad690e50b6cc58974b00f581d7f168e46bfb0d7a65a087fcc35` | `4a816b9090ded5ef8f6be75cb067fc7c20c7a9dc` |
+| teecryptor | `sha256:69e26a0c6300e32878e1ab735592d357c7bcfdc978cff3206a5d3840d945179a` | `7099fc89bb8ac423aca281c23a32b1ac5acca371` |
+| zee-k | `sha256:2a4b3326198fd4f5a103156c2e3ae383eb4a3256a1e8ad8f9836f1ccc27b82f1` | `e597481b965c346862fba87c2e4764ce173bb58e` |
+| zee-k, previous | `sha256:7f757e6abcd4ff49e0c67e825505d2cd9f019f1a6a8649fc7a0257c5b9113fe1` | `91d81d3df5618a01106c2f345a6fa1eab91cc0de` |
+
 ## v1.0.8 - 2026-11-15
 
 | Image | Digest | Source commit |
