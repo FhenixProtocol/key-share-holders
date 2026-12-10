@@ -1,4 +1,4 @@
-# Shared values for release v1.0.8. Rendered by .github/workflows/release.yml.
+# Shared values for release v1.0.9. Rendered by .github/workflows/release.yml.
 # Do not edit by hand. The next release overwrites this file.
 #
 # Your own project is NOT here. Pass it on the command line:
@@ -27,7 +27,8 @@ attested_readers = {
     gce_project_id = "fhenix-mainnet"
     secret_id      = "cofhe-tee-zk-signer"
     images = [
-      { image_digest = "sha256:7f757e6abcd4ff49e0c67e825505d2cd9f019f1a6a8649fc7a0257c5b9113fe1", source_sha = "91d81d3df5618a01106c2f345a6fa1eab91cc0de" },
+      { image_digest = "sha256:2a4b3326198fd4f5a103156c2e3ae383eb4a3256a1e8ad8f9836f1ccc27b82f1", source_sha = "e597481b965c346862fba87c2e4764ce173bb58e" },
+      { image_digest = "sha256:7f757e6abcd4ff49e0c67e825505d2cd9f019f1a6a8649fc7a0257c5b9113fe1", source_sha = "91d81d3df5618a01106c2f345a6fa1eab91cc0de" }, # previous
     ]
   }
 }
